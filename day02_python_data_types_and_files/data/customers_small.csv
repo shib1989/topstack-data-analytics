@@ -1,0 +1,16 @@
+Customer_ID,Name,City,PIN_Code,Age,Num_Orders,Total_Spend_INR,Has_App
+C0001,Moumita Khan,Howrah,711101,29,7,6561.44,True
+C0002,Sourav Kar,Salt Lake,700091,41,18,18802.85,True
+C0003,Arjun Das,Kolkata,700001,33,5,4275.9,False
+C0004,Priya Ghosh,Chinsurah,712101,26,9,9120.0,True
+C0005,Rahul Saha,Bandel,712123,38,3,2150.5,False
+C0006,Sneha Roy,Kolkata,700001,31,14,16540.25,True
+C0007,Imran Khan,Howrah,711101,45,6,7300.0,True
+C0008,Ananya Sen,Durgapur,713201,24,4,3890.75,False
+C0009,Kunal Bose,Kolkata,700001,36,21,24410.6,True
+C0010,Payel Dutta,Chinsurah,712101,28,8,8455.1,True
+C0011,Ritam Pal,Salt Lake,700091,52,11,13200.0,False
+C0012,Ishita Mondal,Bandel,712123,22,2,1499.0,True
+C0013,Tanmoy Sarkar,Kolkata,700001,47,16,19875.3,True
+C0014,Swati Nandi,Durgapur,713201,34,7,6980.4,False
+C0015,Abhishek Gupta,Howrah,711101,30,10,11050.0,True

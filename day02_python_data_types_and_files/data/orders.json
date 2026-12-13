@@ -1,0 +1,96 @@
+[
+  {
+    "order_id": "O5001",
+    "customer_id": "C0009",
+    "payment": "UPI",
+    "items": [
+      {
+        "product": "Laptop Bag",
+        "qty": 1,
+        "price": 1499
+      },
+      {
+        "product": "Wireless Mouse",
+        "qty": 2,
+        "price": 599
+      }
+    ],
+    "coupon": "NEW10"
+  },
+  {
+    "order_id": "O5002",
+    "customer_id": "C0003",
+    "payment": "COD",
+    "items": [
+      {
+        "product": "Notebook Pack",
+        "qty": 3,
+        "price": 249
+      }
+    ]
+  },
+  {
+    "order_id": "O5003",
+    "customer_id": "C0001",
+    "payment": "Card",
+    "items": [
+      {
+        "product": "Earphones",
+        "qty": 1,
+        "price": 899
+      },
+      {
+        "product": "Water Bottle",
+        "qty": 1,
+        "price": 399
+      }
+    ],
+    "coupon": null
+  },
+  {
+    "order_id": "O5004",
+    "customer_id": "C0013",
+    "payment": "UPI",
+    "items": [
+      {
+        "product": "Backpack",
+        "qty": 1,
+        "price": 1899
+      }
+    ],
+    "delivery": {
+      "city": "Kolkata",
+      "days": 2
+    }
+  },
+  {
+    "order_id": "O5005",
+    "customer_id": "C0006",
+    "payment": "Wallet",
+    "items": [
+      {
+        "product": "Pen Drive 64GB",
+        "qty": 2,
+        "price": 549
+      },
+      {
+        "product": "Desk Lamp",
+        "qty": 1,
+        "price": 1299
+      }
+    ],
+    "coupon": "FEST20"
+  },
+  {
+    "order_id": "O5006",
+    "customer_id": "C0002",
+    "payment": "UPI",
+    "items": [
+      {
+        "product": "Water Bottle",
+        "qty": 4,
+        "price": 399
+      }
+    ]
+  }
+]
